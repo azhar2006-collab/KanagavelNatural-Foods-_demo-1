@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="description" content="Kanagavel Natural Foods — Traditional rice, native millets, cold-pressed oils, whole spices, and unrefined natural sweeteners with simple WhatsApp ordering.">
+  <title>Kanagavel Natural Foods — Natural Pantry Staples</title>
+  <link rel="icon" type="image/png" href="assets/images/kanagavel-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="icon-btn mobile-only"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="#top" class="brand-logo" aria-label="Kanagavel Natural Foods home">
+          <span class="brand-emblem" aria-hidden="true">
+            <img src="assets/images/kanagavel-logo.png" alt="" width="38" height="38">
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Kanagavel</span>
+            <span class="brand-sub">Natural Foods</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#shop" class="nav-link">Shop</a>
+        <a href="#how-to-order" class="nav-link">How to Order</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <form class="header-search desktop-only-search" id="header-search-form" role="search">
+          <label for="header-search-input" class="sr-only">Search products</label>
+          <input
+            type="search"
+            id="header-search-input"
+            class="header-search-input"
+            placeholder="Search rice, millets, oils..."
+            autocomplete="off"
+          >
+          <button type="submit" class="header-search-btn" aria-label="Search catalog">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+            </svg>
+          </button>
+        </form>
+
+        <button
+          type="button"
+          id="mobile-search-toggle"
+          class="icon-btn mobile-search-btn"
+          aria-label="Toggle product search"
+          aria-expanded="false"
+          aria-controls="mobile-search-bar"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="cart-toggle-btn"
+          class="cart-trigger-btn"
+          aria-label="Open shopping cart"
+          aria-expanded="false"
+          aria-controls="cart-drawer"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z"></path>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="cart-trigger-label">Cart</span>
+          <span class="cart-badge" id="header-cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Mobile Search Bar -->
+    <div id="mobile-search-bar" class="mobile-search-bar" hidden>
+      <div class="container">
+        <form id="mobile-search-form" class="mobile-search-form" role="search">
+          <label for="mobile-search-input" class="sr-only">Search products</label>
+          <input
+            type="search"
+            id="mobile-search-input"
+            class="mobile-search-input"
+            placeholder="Search rice, millets, oils, spices..."
+            autocomplete="off"
+          >
+          <button type="submit" class="btn btn-gold btn-sm">Find</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="mobile-nav-backdrop" hidden>
+    <div class="mobile-nav-panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div class="mobile-nav-header">
+        <span class="mobile-nav-title">Kanagavel Natural Foods</span>
+        <button type="button" id="mobile-menu-close" class="icon-btn" aria-label="Close navigation menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile menu links">
+        <a href="#shop" class="mobile-nav-link">Shop Products</a>
+        <a href="#how-to-order" class="mobile-nav-link">How to Order</a>
+        <a href="#about" class="mobile-nav-link">About Kanagavel</a>
+        <a href="#contact" class="mobile-nav-link">Contact &amp; Enquiry</a>
+      </nav>
+      <div class="mobile-nav-categories">
+        <p class="mobile-nav-section-label">Browse Categories</p>
+        <div class="mobile-cat-list" id="mobile-category-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero-section" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy fade-in-up">
+          <div class="hero-eyebrow-row">
+            <span class="hero-eyebrow-rule" aria-hidden="true"></span>
+            <p class="eyebrow">Kanagavel Natural Foods</p>
+          </div>
+          <h1 class="hero-title">Natural Goodness, Delivered with Care.</h1>
+          <p class="hero-subtitle">
+            Traditional rice varieties, native millets, cold-pressed oils, aromatic spices, and unrefined natural sweeteners—curated for everyday kitchens and ordered effortlessly via WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-gold btn-lg">
+              Shop Products
+              <svg class="icon-sm" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="10" x2="16" y2="10"></line>
+                <polyline points="11 5 16 10 11 15"></polyline>
+              </svg>
+            </a>
+            <a href="#how-to-order" class="btn btn-outline-gold btn-lg">How to Order</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Store values">
+            <li><span class="highlight-dot" aria-hidden="true"></span>Traditional Pantry Staples</li>
+            <li><span class="highlight-dot" aria-hidden="true"></span>Multiple Pack Sizes</li>
+            <li><span class="highlight-dot" aria-hidden="true"></span>Direct WhatsApp Ordering</li>
+          </ul>
+        </div>
+
+        <div class="hero-media fade-in-up">
+          <div class="hero-composition">
+            <div class="hero-backdrop-card" aria-hidden="true"></div>
+            <div class="hero-frame">
+              <img
+                src="assets/images/hero-natural-foods.jpg"
+                alt="Curated natural pantry ingredients including black rice, native millets, cold-pressed sesame oil, turmeric, black peppercorns, and cane jaggery on woven ivory linen"
+                width="1152"
+                height="864"
+                loading="eager"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="hero-editorial-badge">
+              <span class="hero-badge-icon" aria-hidden="true">
+                <img src="assets/images/kanagavel-logo.png" alt="" width="40" height="40">
+              </span>
+              <div class="hero-badge-copy">
+                <span class="hero-badge-title">Pure Kitchen Essentials</span>
+                <span class="hero-badge-sub">Packed with care · Simple WhatsApp checkout</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SHOP SECTION ===================== -->
+    <section class="section shop-section" id="shop" aria-labelledby="shop-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Our Pantry Collection</p>
+            <h2 class="section-title" id="shop-heading">Shop Natural Staples</h2>
+          </div>
+          <p class="section-lead">
+            Select your preferred pack size on any product card, add items to your cart, and send your order directly on WhatsApp.
+          </p>
+        </div>
+
+        <!-- Shop Toolbar: Search, Category Chips & Sorting -->
+        <div class="shop-toolbar">
+          <div class="toolbar-top-row">
+            <div class="search-field-wrap">
+              <svg class="search-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"></circle>
+                <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+              </svg>
+              <label for="shop-search" class="sr-only">Search products by name or category</label>
+              <input
+                type="search"
+                id="shop-search"
+                class="search-input"
+                placeholder="Search rice, millets, oils, spices, jaggery..."
+                autocomplete="off"
+              >
+              <button
+                type="button"
+                id="shop-search-clear"
+                class="search-clear-btn"
+                aria-label="Clear search"
+                hidden
+              >
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                  <line x1="5" y1="5" x2="15" y2="15"></line>
+                  <line x1="15" y1="5" x2="5" y2="15"></line>
+                </svg>
+              </button>
+            </div>
+
+            <div class="sort-field-wrap">
+              <label for="shop-sort" class="sort-label">Sort by</label>
+              <select id="shop-sort" class="sort-select">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="category-bar" id="category-filters" role="group" aria-label="Filter products by category"></div>
+        </div>
+
+        <div class="shop-status-bar">
+          <p id="shop-results-status" class="results-status" aria-live="polite">Showing 12 products</p>
+        </div>
+
+        <!-- Product Grid: 2 cols mobile (including 320px), 3 cols tablet, 4 cols desktop -->
+        <div id="product-grid" class="product-grid"></div>
+
+        <!-- Empty Filter Results State -->
+        <div id="shop-empty-state" class="shop-empty-state" hidden>
+          <div class="empty-icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+            </svg>
+          </div>
+          <h3>No matching products found</h3>
+          <p>Try a different keyword or reset your category filter to view the full catalog.</p>
+          <button type="button" id="reset-filters-btn" class="btn btn-outline-gold">Show All Products</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <!-- EDITABLE ABOUT COPY: Customize your brand story, sourcing ethos, and values below -->
+    <section class="section section-ivory" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">About Kanagavel Natural Foods</p>
+          <h2 class="section-title" id="about-heading">Honest Everyday Ingredients, Packed with Care</h2>
+          <p class="about-paragraph">
+            Kanagavel Natural Foods focuses on timeless kitchen staples—traditional heirloom rice varieties, native South Indian millets, cold-pressed cooking oils, aromatic whole spices, and unrefined natural sweeteners.
+          </p>
+          <p class="about-paragraph">
+            We believe buying pantry essentials should feel straightforward and personal. Instead of complicated accounts or hidden checkout fees, you can explore pack sizes at your pace and confirm your order directly with our team on WhatsApp.
+          </p>
+          <div class="about-cta">
+            <a href="#shop" class="btn btn-gold">Explore the Collection</a>
+          </div>
+        </div>
+
+        <div class="about-pillars">
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21c-4.5-2.5-7-6.3-7-10.8C5 6.8 8 4 12 4s7 2.8 7 6.2c0 4.5-2.5 8.3-7 10.8z"></path>
+                <path d="M12 10v7"></path>
+                <path d="M12 13l3-2.2"></path>
+              </svg>
+            </span>
+            <div>
+              <h3>Traditional Staples</h3>
+              <p>Curated selection of heritage rice, native millets, cold-pressed oils, spices, and jaggery.</p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="6" width="16" height="14" rx="2.5"></rect>
+                <path d="M8 6V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V6"></path>
+                <line x1="4" y1="11" x2="20" y2="11"></line>
+              </svg>
+            </span>
+            <div>
+              <h3>Practical Pack Sizes</h3>
+              <p>Choose convenient weights and bottle sizes suited to your household cooking routine.</p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"></path>
+              </svg>
+            </span>
+            <div>
+              <h3>Clear Order Confirmation</h3>
+              <p>Review every item before sending; availability, delivery charges, and payment are confirmed personally on WhatsApp.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HOW TO ORDER SECTION ===================== -->
+    <section class="section" id="how-to-order" aria-labelledby="order-steps-heading">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="eyebrow">Simple Ordering Process</p>
+          <h2 class="section-title" id="order-steps-heading">How to Order</h2>
+          <p class="section-lead">
+            Place your order in three easy steps—no logins or complex checkout forms required.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3 class="step-title">Add Items to Cart</h3>
+            <p class="step-text">
+              Browse products by category, choose your preferred weight or bottle variant, and click <strong>Add to Cart</strong>.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3 class="step-title">Enter Delivery Details</h3>
+            <p class="step-text">
+              Open your cart, adjust item quantities if needed, and fill in your name, phone number, delivery address, and pincode.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3 class="step-title">Send on WhatsApp</h3>
+            <p class="step-text">
+              Click <strong>Order on WhatsApp</strong> to open a pre-filled summary, tap Send in WhatsApp, and wait for our store to confirm availability, delivery charges, and payment details.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <!-- EDITABLE CONTACT COPY: Update address, hours, and WhatsApp details below as needed -->
+    <section class="section section-ivory" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-wrap">
+        <div class="contact-card">
+          <div class="contact-main">
+            <p class="eyebrow">Get in Touch</p>
+            <h2 class="section-title" id="contact-heading">Direct WhatsApp Enquiries &amp; Orders</h2>
+            <p class="contact-desc">
+              Have a question about pack sizes, item availability, or bulk household quantities? Reach out to Kanagavel Natural Foods directly on WhatsApp.
+            </p>
+            <div class="contact-actions">
+              <a
+                href="https://wa.me/919884400019?text=Hello%20Kanagavel%20Natural%20Foods!%20I%20would%20like%20to%20enquire%20about%20your%20products."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold btn-lg"
+              >
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2a9.9 9.9 0 0 0-8.58 14.87L2 22l5.28-1.38A9.9 9.9 0 1 0 12.04 2Zm5.77 14.04c-.24.69-1.41 1.32-1.95 1.4-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.96-4.4-.15-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.59.82 2.02.9 2.17.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.12.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.07.13.07.72-.17 1.41Z"/>
+                </svg>
+                Message on WhatsApp
+              </a>
+              <a href="tel:+919884400019" class="btn btn-outline-gold btn-lg">Call 9884400019</a>
+            </div>
+          </div>
+
+          <div class="contact-details-panel">
+            <div class="contact-detail-item">
+              <span class="detail-label">WhatsApp Order Line</span>
+              <a href="https://wa.me/919884400019" target="_blank" rel="noopener noreferrer" class="detail-value detail-link">
+                +91 98844 00019
+              </a>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Ordering Hours (Editable)</span>
+              <span class="detail-value">Mon – Sat · 9:00 AM – 8:00 PM</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Order Confirmation</span>
+              <span class="detail-value">Availability, delivery charges &amp; payment details shared on WhatsApp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo">
+          <span class="brand-emblem" aria-hidden="true">
+            <img src="assets/images/kanagavel-logo.png" alt="" width="38" height="38">
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Kanagavel</span>
+            <span class="brand-sub">Natural Foods</span>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          Natural Goodness, Delivered with Care. Everyday traditional rice, millets, cold-pressed oils, spices, and natural sweeteners.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#shop">Shop Products</a></li>
+          <li><a href="#how-to-order">How to Order</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Categories</h3>
+        <ul class="footer-links" id="footer-category-links">
+          <li><a href="#shop" data-category="Traditional Rice">Traditional Rice</a></li>
+          <li><a href="#shop" data-category="Millets">Millets</a></li>
+          <li><a href="#shop" data-category="Cold-Pressed Oils">Cold-Pressed Oils</a></li>
+          <li><a href="#shop" data-category="Desi Ghee">Desi Ghee</a></li>
+          <li><a href="#shop" data-category="Spices">Spices</a></li>
+          <li><a href="#shop" data-category="Natural Sweeteners">Natural Sweeteners</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">WhatsApp Orders</h3>
+        <p class="footer-note">
+          WhatsApp: <a href="https://wa.me/919884400019" target="_blank" rel="noopener noreferrer">+91 98844 00019</a>
+        </p>
+        <p class="footer-note">
+          All orders are confirmed personally in WhatsApp before payment and dispatch.
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="copyright-year">2026</span> Kanagavel Natural Foods. All rights reserved.</p>
+      <p class="footer-demo-note">Sample product catalog displayed for storefront setup.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== FLOATING WHATSAPP ENQUIRY BUTTON ===================== -->
+  <a
+    id="floating-whatsapp"
+    class="floating-whatsapp"
+    href="https://wa.me/919884400019?text=Hello%20Kanagavel%20Natural%20Foods!%20I%20would%20like%20to%20enquire%20about%20your%20products."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp product enquiry with Kanagavel Natural Foods"
+  >
+    <svg class="floating-wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2a9.9 9.9 0 0 0-8.58 14.87L2 22l5.28-1.38A9.9 9.9 0 1 0 12.04 2Zm5.77 14.04c-.24.69-1.41 1.32-1.95 1.4-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.96-4.4-.15-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.59.82 2.02.9 2.17.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.12.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.07.13.07.72-.17 1.41Z"/>
+    </svg>
+    <span class="floating-wa-label">WhatsApp Enquiry</span>
+  </a>
+
+  <!-- ===================== PRODUCT DETAILS MODAL ===================== -->
+  <div id="product-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+      <button type="button" id="modal-close-btn" class="modal-close-btn" aria-label="Close product details">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-content-grid">
+        <div class="modal-media-box">
+          <img id="modal-product-image" src="" alt="">
+        </div>
+
+        <div class="modal-info">
+          <p class="eyebrow" id="modal-product-category"></p>
+          <h2 class="modal-title" id="modal-product-title"></h2>
+          <p class="modal-price" id="modal-product-price"></p>
+          <p class="modal-description" id="modal-product-description"></p>
+
+          <div class="modal-variants-block">
+            <span class="field-label">Select Pack / Weight</span>
+            <div id="modal-variant-options" class="variant-pills" role="radiogroup" aria-label="Product weight or variant options"></div>
+          </div>
+
+          <div class="modal-qty-block">
+            <label for="modal-qty-value" class="field-label">Quantity</label>
+            <div class="qty-stepper">
+              <button type="button" id="modal-qty-dec" class="qty-btn" aria-label="Decrease quantity">&minus;</button>
+              <span id="modal-qty-value" class="qty-value" aria-live="polite">1</span>
+              <button type="button" id="modal-qty-inc" class="qty-btn" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" id="modal-add-to-cart" class="btn btn-gold btn-lg btn-full">
+              Add to Cart
+            </button>
+            <button type="button" id="modal-view-cart-btn" class="btn btn-outline-gold btn-full" hidden>
+              Open Cart &amp; Checkout
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SHOPPING CART & WHATSAPP CHECKOUT DRAWER ===================== -->
+  <div id="cart-drawer" class="drawer-backdrop" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="drawer-header">
+        <div>
+          <h2 class="drawer-title" id="cart-drawer-title">
+            Your Cart <span class="drawer-count" id="drawer-cart-count">(0)</span>
+          </h2>
+          <p class="drawer-subtitle">Order directly on WhatsApp (+91 98844 00019)</p>
+        </div>
+        <button type="button" id="cart-close-btn" class="icon-btn" aria-label="Close shopping cart">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="cart-drawer-body">
+        <!-- Empty Cart View -->
+        <div id="cart-empty-state" class="cart-empty-state" hidden>
+          <div class="empty-icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 7h12l-1 13H7L6 7z"></path>
+              <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+            </svg>
+          </div>
+          <h3>Your cart is empty</h3>
+          <p>Explore our traditional rice, millets, cold-pressed oils, spices, and natural sweeteners to start your order.</p>
+          <button type="button" id="empty-browse-btn" class="btn btn-gold">Browse Products</button>
+        </div>
+
+        <!-- Filled Cart + Checkout View -->
+        <div id="cart-filled-state" hidden>
+          <ul id="cart-items-list" class="cart-items-list" aria-label="Cart items"></ul>
+
+          <div class="cart-summary-card">
+            <div class="summary-row">
+              <span>Items Total</span>
+              <strong id="cart-total-amount" class="summary-total">₹0</strong>
+            </div>
+            <p class="summary-disclaimer">
+              Availability, delivery charges, and payment details will be confirmed by the store on WhatsApp.
+            </p>
+          </div>
+
+          <form id="checkout-form" class="checkout-form" novalidate>
+            <div class="checkout-form-header">
+              <h3>Delivery Details</h3>
+              <p>Required before opening WhatsApp</p>
+            </div>
+
+            <div class="form-field">
+              <label for="customer-name" class="field-label">Full Name <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="customer-name"
+                name="customerName"
+                class="form-input"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+              >
+              <p class="field-error" id="error-customer-name" role="alert" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="customer-phone" class="field-label">Phone Number <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="tel"
+                id="customer-phone"
+                name="customerPhone"
+                class="form-input"
+                inputmode="tel"
+                placeholder="10-digit mobile number"
+                autocomplete="tel"
+                required
+              >
+              <p class="field-error" id="error-customer-phone" role="alert" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="customer-address" class="field-label">Delivery Address <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="customer-address"
+                name="customerAddress"
+                class="form-input form-textarea"
+                rows="2"
+                placeholder="Door no., street, landmark, area, city"
+                autocomplete="street-address"
+                required
+              ></textarea>
+              <p class="field-error" id="error-customer-address" role="alert" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="customer-pincode" class="field-label">Pincode <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="customer-pincode"
+                name="customerPincode"
+                class="form-input"
+                inputmode="numeric"
+                maxlength="6"
+                placeholder="6-digit pincode"
+                autocomplete="postal-code"
+                required
+              >
+              <p class="field-error" id="error-customer-pincode" role="alert" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="customer-notes" class="field-label">Order Notes <span class="opt">(Optional)</span></label>
+              <textarea
+                id="customer-notes"
+                name="customerNotes"
+                class="form-input form-textarea"
+                rows="2"
+                placeholder="Preferred delivery window or instructions"
+              ></textarea>
+            </div>
+
+            <button type="submit" id="whatsapp-checkout-btn" class="btn btn-gold btn-lg btn-full checkout-submit-btn">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2a9.9 9.9 0 0 0-8.58 14.87L2 22l5.28-1.38A9.9 9.9 0 1 0 12.04 2Zm5.77 14.04c-.24.69-1.41 1.32-1.95 1.4-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.96-4.4-.15-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.59.82 2.02.9 2.17.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.12.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.07.13.07.72-.17 1.41Z"/>
+              </svg>
+              Order on WhatsApp
+            </button>
+
+            <p class="checkout-helper-note">
+              Clicking this button opens WhatsApp with your formatted order message. Please press <strong>Send</strong> in WhatsApp—our store will confirm your order directly.
+            </p>
+          </form>
+
+          <!-- Honest Next-Step Notice shown after opening WhatsApp (NEVER claims "Order Confirmed") -->
+          <div id="whatsapp-launched-notice" class="wa-launched-notice" role="status" aria-live="polite" hidden>
+            <div class="wa-notice-head">
+              <span class="wa-notice-badge">Next Step in WhatsApp</span>
+            </div>
+            <p>
+              WhatsApp has been prepared with your order details. Please tap <strong>Send</strong> inside WhatsApp—Kanagavel Natural Foods will confirm availability, delivery charges, and payment details with you. Your cart items remain saved here.
+            </p>
+            <div class="wa-notice-actions">
+              <a id="wa-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm">
+                Open WhatsApp Again
+              </a>
+              <button type="button" id="copy-order-msg-btn" class="btn btn-subtle btn-sm">
+                Copy Order Message
+              </button>
+            </div>
+            <p id="copy-feedback" class="copy-feedback" hidden>Order message copied to clipboard.</p>
+          </div>
+
+          <div class="drawer-footer-utility">
+            <button type="button" id="clear-cart-btn" class="text-action-btn">Clear Cart Items</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Live Toast Region for Add-to-Cart Feedback -->
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
